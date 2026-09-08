@@ -25,8 +25,10 @@ ShellRoot {
 				Audio {}
 			]
 			centre: [
-				NiriWorkspaces {
+
+				Workspaces {
 					names: ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'] // workspace names (leave blank to default to workspace index)
+					wrap: true // whether to wrap around on scroll
 				}
 			]
 			right: [
@@ -70,7 +72,7 @@ ShellRoot {
 	}
 
 	NotificationToasts {
-		anchors: Edges.Left | Edges.Right // anchor points (edges left+right will centre)
+		anchors: Edges.Right // anchor points (edges left+right will centre)
 		displays: ["DP-1"] // outputs to display on (empty list will display on all outputs)
 	}
 
